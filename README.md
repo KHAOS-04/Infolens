@@ -10,6 +10,17 @@ It does not declare content "true" or "false." It shows the evidence it found an
 
 ---
 
+## Why Infolens
+
+Misinformation spreads quickly, and the Philippines is especially exposed: high social media use, heavy reliance on social media for news, and uneven digital literacy. Existing tools tend to fall short for everyday users:
+
+- They require manual searching and prior knowledge of where to verify.
+- They focus on text and overlook misleading images and infographics.
+- They are built mainly for English and handle Filipino or Taglish poorly.
+- Their outputs are technical or numeric and hard for non-experts to read.
+
+Infolens is built to close these gaps in one tool: text and image support, English, Filipino, and Taglish, no disruption to normal browsing, and results in plain language.
+
 ## Features
 
 - **Right-click analysis.** Analyze user-selected content via right-click context menu (an **Analyze Information** entry is added to the menu).
