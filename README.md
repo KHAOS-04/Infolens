@@ -6,7 +6,7 @@ Infolens is a Google Chrome extension that helps people judge how credible the t
 
 It does not declare content "true" or "false." It shows the evidence it found and lets the user decide.
 
-> Infolens is a research prototype developed as an undergraduate thesis at the College of Computing and Informatics, Iloilo Science and Technology University (BS Computer Science).
+> Infolens is a research prototype developed as an undergraduate thesis at Iloilo Science and Technology University (BS Computer Science).
 
 ---
 
