@@ -220,7 +220,7 @@ Scrum suited the project because classification thresholds, scoring weights, lan
 
 BS Computer Science thesis team, College of Computing and Informatics, Iloilo Science and Technology University, La Paz, Iloilo City:
 
-- Kia I. Soguilon, Group Leader
+- Kia I. Soguilon, Thesis Leader
 - Adrianne S. Velado
 - John Lloyd A. Segundine
 - Kurt Chester S. Jalandoni
