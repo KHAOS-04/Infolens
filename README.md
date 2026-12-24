@@ -225,3 +225,7 @@ BS Computer Science thesis team, College of Computing and Informatics, Iloilo Sc
 - John Lloyd A. Segundine
 - Kurt Chester S. Jalandoni
 - Reynaldo Jose J. Suello III
+
+## Acknowledgments
+
+Infolens builds on open-source tools including spaCy, VADER, sentence-transformers, Tesseract, FastAPI, and the Chrome extension platform, and draws on earlier credibility tools such as BRENDA and Pino as part of the research background.
