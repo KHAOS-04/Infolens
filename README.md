@@ -1,4 +1,14 @@
+# Infolens
 
+**A Natural Language Processing and Information Retrieval System for Accessible Credibility Assessment of Digital Content**
+
+Infolens is a Google Chrome extension that helps people judge how credible the text and images they see online are, without leaving the page. Select something, right-click, and Infolens returns a plain-language explanation, supporting sources, and three credibility indicators: **content type**, **content tone**, and **information status**.
+
+It does not declare content "true" or "false." It shows the evidence it found and lets the user decide.
+
+> Infolens is a research prototype developed as an undergraduate thesis at Iloilo Science and Technology University (BS Computer Science).
+
+---
 
 ## Why Infolens
 
